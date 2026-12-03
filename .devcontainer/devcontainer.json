@@ -1,0 +1,3 @@
+{
+  "postStartCommand": "echo This is a test"
+}

@@ -1,8 +1,8 @@
 # ChromeProxy
-Easy setup, for a fully-featured Google Chrome in your browser. Also comes with terminal environment.
+Easy setup, for a fully-featured Google Chrome in your browser. Also comes with terminal environment and a large variety of other apps.
 
 > ### Returning?
-> Returning? Run `./startup.sh update`
+> Returning? Run `./startup.sh --update`
 
 ## Get started
 Create a codespace of this repository by clicking the dropdown under the **Code** button, selecting the **Codespaces** tab. Wait for it to be set up.
@@ -34,6 +34,9 @@ Then go to *Ports* and right-click on the forwarded port. Change the protocol to
 Be patient. That's all you need. First setup will take longer, the times after that will be much faster. Do not attempt to end the download early.
 
 ## Versions
+
+### v3.3
+More consistent arguments and added .devcontainer
 
 ### v3.2
 Kills hanging keep-alive processes that were affecting performance of previous versions.

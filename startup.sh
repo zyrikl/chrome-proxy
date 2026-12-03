@@ -3,29 +3,31 @@
 if [ $# -eq 0 ]; then
   echo "No arguments passed... Going directly to Chrome..."
 else
-  if [[ "$1" == "clean" ]]; then
+  if [[ "$1" == "--clean" ]]; then
+    echo "Removing unnecessary files..."
     rm -rf ".devcontainer"
     exit 0
-  elif [[ "$1" == "update" ]]; then
+  elif [[ "$1" == "--update" ]]; then
+    rm -rf ".devcontainer"
     git pull
     exit 0
   elif [[ "$1" == "--version" ]]; then
-    echo "ChromeProxy v3.1, created by zyrikl."
+    echo "ChromeProxy v3.3, created by zyrikl."
     exit 0
   fi
 fi
 
-# if [ ! -d "./.devcontainer" ]; then
-#   echo "Creating postStartCommand for convenience..."
+if [ ! -d "./.devcontainer" ]; then
+  echo "Creating postStartCommand for convenience..."
 
-#   mkdir ".devcontainer"
-#   cd ".devcontainer"
+  mkdir ".devcontainer"
+  cd ".devcontainer"
 
-#   touch "devcontainer.json"
-#   echo "{" >> "devcontainer.json"
-#   echo "  \"postStartCommand\": \"echo This is a test\"" >> "devcontainer.json"
-#   echo "}" >> "devcontainer.json"
-# fi
+  touch "devcontainer.json"
+  echo "{" >> "devcontainer.json"
+  echo "  \"postStartCommand\": \"echo This is a test\"" >> "devcontainer.json"
+  echo "}" >> "devcontainer.json"
+fi
 
 while true; do
   printf '\0'
